@@ -20,6 +20,7 @@ Repository foundation and validation tooling are being prepared. There is no rel
 
 ### Changed
 
+- The archive metadata titles the record "SC NEUROMORPHIC COMPUTING SYSTEMS Circuit Automation", so it names the group the repository belongs to; only the title changes.
 - The open Dependabot updates are adopted: the development lock moves coverage to 7.17.3, markdown to 3.11.3, ruff to 0.17.6, uv to 0.13.10 and zizmor to 1.32.0; the rejection lock moves coverage to 7.17.3; the workflows pin astral-sh/setup-uv at v10.4.0 and github/codeql-action at v4.39.5; CI installs uv 0.13.10, the locked version. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
 - The open Dependabot updates are adopted: the development lock moves coverage to 7.17.5, markdown to 3.11.4 and zizmor to 1.33.1; the rejection lock moves coverage to 7.17.5. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
 - The open Dependabot updates are adopted: the development lock moves coverage to 7.18.0 and filelock to 4.3.0; the rejection lock moves coverage to 7.18.0. The move to filelock 4.3.0 fixes the open security advisories Dependabot reports for it (three medium and three low). The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
