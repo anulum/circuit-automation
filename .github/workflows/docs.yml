@@ -44,8 +44,8 @@ jobs:
     - name: Select the verified uv release
       uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951
       with:
-        version: 0.13.10
-        checksum: bf65ac1a0af10f92c522d91ac096c7c0a39657647b155577e7836c2cbbb4526c
+        version: 0.13.13
+        checksum: f5721ccf97321af0b405ca7d615a830a332848e3dfb293bcd93e95c829ab37a9
         python-version: 3.13.16
         python-arch: x86_64
         enable-cache: true
