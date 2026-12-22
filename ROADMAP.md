@@ -13,6 +13,7 @@ CIRCUIT-AUTOMATION — repository foundation
 ## Current foundation
 
 **Being qualified:**
+
 - repository identity and legal texts;
 - architecture and governance;
 - native documentation;
@@ -27,12 +28,14 @@ CIRCUIT-AUTOMATION — repository foundation
 3. **Separate-process `SECS/GEM` and `OPC UA` simulator/adapter harnesses** plus `LOTO` and sub-`50 V` recovery validators.
 
 **Enrolled with every implementation change:**
+
 - strict native typing and linting;
 - native documentation;
 - meaningful statement and branch coverage;
 - affected boundary tests and benchmarks.
 
 **Requires its own evidence and explicit approval:**
+
 - enabling any physical board, bench instrument or workcell;
 - post-fault cell reconciliation and `LOTO` clearance;
 - public activation and release.

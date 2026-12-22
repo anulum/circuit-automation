@@ -17,6 +17,7 @@ An AI or workflow agent with file, deployment or network-socket permissions coul
 ## Decision
 
 **What Circuit Automation owns:**
+
 - equipment profile, cell profile and resource reservation;
 - robot task, command event, state observation and reconciliation record;
 - autonomy envelope (safety interlock and clamp registry);
@@ -41,5 +42,6 @@ An AI or workflow agent with file, deployment or network-socket permissions coul
 **What it cannot qualify:** unimplemented schemas, solvers, hardware or sign-off verdicts.
 
 **Architectural consequences:**
+
 - Circuit Automation imports only Circuit Core and Circuit Technology, owning `autonomy_envelope` (`circuit_automation.autonomy_envelope.v1` first, for board-surface clamping) and the eight companion cell/equipment records;
 - hardwired emergency stops and human-in-role approvals remain non-bypassable.

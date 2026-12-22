@@ -31,6 +31,7 @@ Circuit Automation is part of the **SC Neuromorphic Computing Systems** group (S
 </p>
 
 **What does not exist yet:**
+
 - an equipment driver, robotic cell controller or clamp-enforcement daemon;
 - a registered runtime record schema;
 - any connected factory cell, robot or physical machine.
@@ -60,6 +61,7 @@ Circuit Automation is part of the **SC Neuromorphic Computing Systems** group (S
 **Capability registration and handoffs:** Registers the cell and robotics tool-profile manifests with Circuit Core and supplies native observations and input-surface clamp envelopes to Circuit Core, Circuit Flow, Circuit Lab, Circuit Prototyping, Circuit Manufacturing, Circuit Acceptance, Circuit Workbench and Neuro Evidence Bench.
 
 **Explicit non-claims and operating boundaries:**
+
 - It belongs to the planned manufacturing path and imports only Circuit Core and Circuit Technology — zero Circuit Manufacturing imports — keeping the architecture strictly acyclic.
 - Software autonomy envelopes never replace hardwired local emergency stops, safety relays or physical interlocks.
 - Its input-surface clamp registry blocks all five software-effect classes (`file`, `git_publication`, `deployment`, `migration`, `component_state`) from touching listed equipment, board, JTAG or debug surfaces without an enrolled person-in-role approval.
@@ -67,6 +69,7 @@ Circuit Automation is part of the **SC Neuromorphic Computing Systems** group (S
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -87,6 +90,7 @@ Every future domain artefact will carry the platform's common provenance envelop
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service or released package;
 - a performed simulation, hardware measurement or sign-off verdict.
 
@@ -120,6 +124,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine

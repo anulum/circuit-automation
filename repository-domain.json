@@ -20,10 +20,10 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "CIRCUIT-AUTOMATION",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "df94fbb9a395935149561ec7798988c3539472cfc16e3879ddeaae252c4cc010",
-    "supported_range": ">=3.13.16,<3.14"
+    "development_lock_sha256": "a08c19a2542d7904d416e7c683acc143b9f6e1d298dff75169f835978a5dc571",
+    "supported_range": ">=3.13.18,<3.14"
   },
   "validation_profile": {
     "id": "gotm.enterprise-repository-tier0.local-scaffold",

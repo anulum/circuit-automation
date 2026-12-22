@@ -23,11 +23,13 @@ Foundation qualification is in progress.
 ## Future domain inputs
 
 **Supplied data, with no authority.** The following inputs are treated strictly as supplied data:
+
 - equipment/cell descriptors and clamp lists;
 - qualified recipe releases and robot trajectories;
 - machine telemetry and fault logs.
 
 They grant no authority to:
+
 - bypass or replace hardwired emergency-stop circuits;
 - permit agent software effects on clamped equipment, JTAG or debug surfaces;
 - operate Class 3B/4 open-beam lasers unattended or skip sub-`50 V` bleed / `LOTO` recovery;
