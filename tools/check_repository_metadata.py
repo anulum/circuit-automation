@@ -24,7 +24,7 @@ LIFECYCLE = "public_repository"
 PUBLIC_REMOTE = "https://github.com/anulum/circuit-automation"
 PROFILE_SHA256 = "f453a70eae008c41f8d26a1f495ec3636f64739bcedb9caac0bdf8774300905c"
 STANDARD_SHA256 = "8421674a61444474447fad2f4d2bfc54dc5a1ea12ae988785e57dbcab385938c"
-LOCK_SHA256 = "eaf5a076932b256cf5cb60df8a0bad1f4f268c19d5f5c7134426de1895c1eb4b"
+LOCK_SHA256 = "174702e6d496c6c84c4b67d99d9cf0468d381d907636d0badd2a5a22ea4278d2"
 MAX_INPUT_BYTES = 1_048_576
 #: The nine record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
