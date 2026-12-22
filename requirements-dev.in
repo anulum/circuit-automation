@@ -28,6 +28,7 @@ PyYAML==6.0.5
 reuse==6.3.0
 ruff==0.17.8
 rumdl==0.4.3
+shellcheck-py==0.12.0.1
 taplo==0.9.3
 types-jsonschema==4.26.0.20261220
 types-Markdown==3.11.4.20261217
